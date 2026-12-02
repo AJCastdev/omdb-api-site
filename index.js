@@ -12,14 +12,14 @@ searchForm.addEventListener("submit", (e) => {
   e.preventDefault();
   const searchTerm = searchInput.value.trim();
   if (searchTerm) {
-    fetchMovies(searchForm);
+    fetchMovies(searchTerm);
   }
 });
 
 //  2
 async function fetchMovies(searchTerm) {
   const res = await fetch(
-    "https://www.omdbapi.com/?apikey=${API_KEY}&s=${searchTerm}",
+    `https://www.omdbapi.com/?apikey=${API_KEY}&s=${searchTerm}`,
   );
   const data = await res.json();
 
