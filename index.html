@@ -4,8 +4,9 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Simplified Movies API ref</title>
+    <script src="https://kit.fontawesome.com/28b2af00b5.js" crossorigin="anonymous"></script>
     <link rel="stylesheet" href="style.css" />
-    <script src="index.js" defer></script>
+    <script src="app.js" defer></script>
   </head>
   <body>
     <nav>
@@ -62,47 +63,50 @@
       </div>
 
       <div class="movies-grid" id="moviesGrid">
+    
         <!-- this is where the search results are displayed -->
         <!-- replace the hardcoded values below with dynamic data from your API.  Hint: use .map inside your javascript file (i.e. script.js)-->
         
-        <div class="movie-card">
+        <div class="movie-card movie-card--skeleton">
           <img
-            class="movie-card__img"
+            class="movie-card__img movie-card__img--skeleton"
             src="https://m.media-amazon.com/images/M/MV5BMWEyNDM2ZmQtMmFkNi00MTQ1LTk1MjItMzdlZGJlYmIyYzZlXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg"
             alt=""
           />
-          <h2 class="movie-card__title">Avengers: Endgame</h2>
-          <p class="movie-card__year">2019</p>
+          <h2 class="movie-card__title movie-card__title--skeleton">Avengers: Endgame</h2>
+          <p class="movie-card__year movie-card__year--skeleton">2019</p>
         </div>
-        <div class="movie-card">
+        <div class="movie-card movie-card--skeleton">
           <img
-            class="movie-card__img"
+            class="movie-card__img movie-card__img--skeleton"
             src="https://m.media-amazon.com/images/M/MV5BMjMxNjY2MDU1OV5BMl5BanBnXkFtZTgwNzY1MTUwNTM@._V1_QL75_UX380_CR0,0,380,562_.jpg"
             alt=""
           />
-          <h2 class="movie-card__title">Avengers: Infinity War</h2>
-          <p class="movie-card__year">2018</p>
+          <h2 class="movie-card__title movie-card__title--skeleton">Avengers: Infinity War</h2>
+          <p class="movie-card__year movie-card__year--skeleton">2018</p>
         </div>
-        <div class="movie-card">
+        <div class="movie-card movie-card--skeleton">
           <img
-            class="movie-card__img"
+            class="movie-card__img movie-card__img--skeleton"
             src="https://m.media-amazon.com/images/M/MV5BODBhYTg1NGQtNGVmNS00ZTdiLThjYTYtZDFkNzRiNTZmNDZjXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg"
             alt=""
           />
-          <h2 class="movie-card__title">Avengers: Age of Ultron</h2>
-          <p class="movie-card__year">2015</p>
+          <h2 class="movie-card__title movie-card__title--skeleton">Avengers: Age of Ultron</h2>
+          <p class="movie-card__year movie-card__year--skeleton">2015</p>
         </div>
-        <div class="movie-card">
+        <div class="movie-card movie-card--skeleton">
           <img
-            class="movie-card__img"
+            class="movie-card__img movie-card__img--skeleton"
             src="https://m.media-amazon.com/images/M/MV5BZTA4ZmZlZWQtZDRlYS00ZWZhLTk0MzEtYjExMGIzMTBlZDNlXkEyXkFqcGc@._V1_SX300.jpg"
             alt=""
           />
-          <h2 class="movie-card__title">The Avengers</h2>
-          <p class="movie-card__year">1998</p>
+          <h2 class="movie-card__title movie-card__title--skeleton">The Avengers</h2>
+          <p class="movie-card__year movie-card__year--skeleton">1998</p>
         </div>
-        <div class="movie-card__poster-placeholder">
-          Movie Poster<br />Not Available
+        <div class="movie-card movie-card--skeleton">
+          <div class="movie-card__poster-placeholder">
+            Movie Poster<br />Not Available
+          </div>  
         </div>
         <div class="movie-card__poster-placeholder">
           Movie Poster<br />Not Available
@@ -124,6 +128,6 @@
       <p>Created by Simplified.org. Powered by OMDBapi.</p>
     </footer>
 
-    <script src="script.js"></script>
+
   </body>
 </html>

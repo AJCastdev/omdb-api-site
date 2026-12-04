@@ -16,8 +16,19 @@ searchForm.addEventListener("submit", (e) => {
   }
 });
 
+function showLoadingSkeletons() {
+  const skeletons = Array(10).fill(0).map(() => `<div class="movie-card movie-card--skeleton"></div>
+  <div class="movie-card__img movie-card__img--skeleton"></div>
+  <div class="movie-card__title movie-card__title--skeleton"></div>
+  <div class="movie-card__year movie-card__year--skeleton"></div>`).join("");
+  moviesGrid.innerHTML = skeletons;
+}
+
+
 //  2
 async function fetchMovies(searchTerm) {
+showLoadingSkeletons();
+
   const res = await fetch(
     `https://www.omdbapi.com/?apikey=${API_KEY}&s=${searchTerm}`,
   );
@@ -54,7 +65,19 @@ function displayMovies(movies) {
     .join("");
 
   moviesGrid.innerHTML = movieResults;
+
+
+  moviesGrid.querySelectorAll('.movie-card__img').forEach(img => {
+  img.addEventListener('error', () => {
+    const placeholder = document.createElement('div');
+    placeholder.className = 'movie-card__poster-placeholder';
+    placeholder.innerHTML = 'Movie Poster<br />Not Available';
+    img.replaceWith(placeholder);
+  });
+});
 }  
+
+
 
 sortSelect.addEventListener("change", (e) => {
   sortMovies(e.target.value);
@@ -75,6 +98,5 @@ function sortMovies(sortType) {
 
   displayMovies(sortedMovies);
 }
-
 
 
